@@ -1,0 +1,28 @@
+#include<stdio.h>
+void triangle();
+void square();
+
+
+main()
+{
+ triangle();
+ square();
+}
+
+void triangle()
+{
+printf("    *    \n");
+printf("   * *   \n");
+printf("  *   *  \n");
+printf(" *     * \n");
+printf("*********\n");
+}
+
+void square()
+{
+printf("---------\n");
+printf("|       |\n");
+printf("|       |\n");
+printf("|       |\n");
+printf("---------\n");
+}
